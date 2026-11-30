@@ -1,7 +1,7 @@
 """
 Database Models - Dream AI System
 Using Flask-SQLAlchemy ORM.
-Reem designed the schema, Zayana reviewed it.
+Schema designed by Mohamed Mostafa Metawea.
 
 We went through a few iterations of this schema. The first version
 jammed everything into two tables, which caused JOIN problems when
@@ -53,7 +53,6 @@ class AnalysisResult(db.Model):
     """
     Separate table for analysis results. This way if we update the model later,
     we can re-run analysis without losing the original dream text.
-    Reem's idea and it was a good one.
     """
     __tablename__ = 'analysis_results'
 
