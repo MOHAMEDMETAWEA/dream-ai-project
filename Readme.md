@@ -1,21 +1,12 @@
 # DreamAI — AI-Based Dream Analysis System
 
-> **EEC10212 Integrated Project 1 · National University · BSc ITMB · Spring 2026**
-
-DreamAI is a full-stack web application that lets users record their dreams by text or voice, receive AI-generated emotional analysis, track recurring symbols across entries over time, and view their patterns on a visual dashboard. It was built as a team final-year project following an Agile (Scrum-inspired) development lifecycle.
+DreamAI is a full-stack web application that lets users record their dreams by text or voice, receive AI-generated emotional analysis, track recurring symbols across entries over time, and view their patterns on a visual dashboard. It was built following an Agile (Scrum-inspired) development lifecycle.
 
 ---
 
-## Team
+## Author
 
-| Name                        | Student No. | Role                      |
-| --------------------------- | ----------- | ------------------------- |
-| Zayana Ishaq Rabia Alnadabi | 230391      | System Design & Research  |
-| Noor Talib Albusaidi        | 230393      | UI & Frontend Development |
-| Maram Rabei Alsulaimi       | 230376      | AI Model & Analysis       |
-| Reem Khalfan Aljabri        | 230390      | Database & Testing        |
-
-**Module Tutors:** Ms. Deepali · Ms. Amalu · Ms. Silpa Shankaran
+**Mohamed Mostafa Metawea**
 
 ---
 
@@ -365,4 +356,3 @@ DreamAI is a personal reflection tool, not a medical or psychological diagnostic
 
 ---
 
-*Submitted: 23 April 2026 · EEC10212 Integrated Project 1 · National University*
