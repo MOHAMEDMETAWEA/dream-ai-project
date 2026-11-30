@@ -30,7 +30,7 @@ Design and develop an AI-based system that helps users record and analyse dreams
 - emotional self-monitoring over time
 - simple report/export support through dashboard and JSON export
 
-## PDF coursework alignment
+## Project alignment
 
 ### Task 1: Proposal support items
 
@@ -106,4 +106,4 @@ Design and develop an AI-based system that helps users record and analyse dreams
 - dream entries now store real extracted keywords
 - dashboard now supports data export through the UI
 - frontend text has been cleaned up and launch behaviour is more robust
-- coursework support docs are now included in the repository
+- support docs are now included in the repository
