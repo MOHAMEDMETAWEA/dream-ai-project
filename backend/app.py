@@ -1,7 +1,6 @@
 """
 Dream AI Analysis System - Backend (Flask)
-EEC10212 Integrated Project 1 - National University
-Team: Zayana (230391), Noor (230393), Maram (230376), Reem (230390)
+Author: Mohamed Mostafa Metawea
 
 This is the main Flask application file. It handles all the API routes,
 user authentication, and connects the frontend to the AI model and database.
