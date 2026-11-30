@@ -1,7 +1,7 @@
 """
 Database Schema & Initialization Script
-Dream AI System - EEC10212
-Reem Khalfan Aljabri (230390) - Database & Testing
+Dream AI System
+Mohamed Mostafa Metawea
 
 Run this script once to create the SQLite database and tables.
 After that, Flask-SQLAlchemy will manage everything automatically.
