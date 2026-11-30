@@ -27,7 +27,7 @@ dream-ai-project/
 │   ├── init_db.py            ← Creates tables + seeds demo data
 │   └── dreams.db             ← SQLite database file (auto-created)
 ├── docs/
-│   ├── ASSESSMENT_ALIGNMENT.md     ← Maps code to coursework criteria
+│   ├── ASSESSMENT_ALIGNMENT.md     ← Maps code to project criteria
 │   ├── FINAL_REPORT_OUTLINE.md     ← Section-by-section report guide
 │   ├── GROUP_MEETING_TEMPLATE.md   ← Appendix B meeting notes template
 │   ├── PROJECT_MANAGEMENT_PACK.md  ← Risk register, budget, Gantt, stakeholders
@@ -338,11 +338,11 @@ CREATE TABLE analysis_results (
 
 ---
 
-## Coursework Documents
+## Project Documents
 
 | File                                | Purpose                                                             |
 | ----------------------------------- | ------------------------------------------------------------------- |
-| `docs/ASSESSMENT_ALIGNMENT.md`    | Maps every file to the specific coursework criteria it satisfies    |
+| `docs/ASSESSMENT_ALIGNMENT.md`    | Maps every file to the project criteria it satisfies    |
 | `docs/PROJECT_MANAGEMENT_PACK.md` | Risk register (20 risks), budget, Gantt chart, stakeholder table    |
 | `docs/FINAL_REPORT_OUTLINE.md`    | Section-by-section guide matching the 10,000-word report format     |
 | `docs/GROUP_MEETING_TEMPLATE.md`  | Appendix B meeting notes template (pre-filled with Sprint examples) |
