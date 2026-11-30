@@ -20,7 +20,7 @@ DreamAI provides secure dream journaling, AI-based emotional analysis, recurring
 |---|---|---:|---|
 | Students / end users | High | High | Easy-to-use dream recording and understandable insights |
 | Project team | High | High | Clear scope, division of work, and deliverable completion |
-| Module tutors | High | High | A complete, working, assessable artefact with documentation |
+| Reviewers | High | High | A complete, working artefact with documentation |
 | University | Medium | Medium | Ethical, safe, and academically sound project work |
 | Future employers / reviewers | Medium | Medium | Evidence of technical, teamwork, and documentation skills |
 | Mental health professionals | Low | Low | Clear disclaimer that the tool is not a diagnostic system |
@@ -139,29 +139,24 @@ Iterative Agile-style development
 
 ### Role allocation
 
-| Team member | Responsibility |
+| Author | Responsibility |
 |---|---|
-| Zayana | system design, research, architecture, documentation support |
-| Noor | UI, frontend, dashboard, responsiveness |
-| Maram | AI model selection, emotion analysis, keyword/pattern logic |
-| Reem | database design, testing, storage, validation |
+| Mohamed Mostafa Metawea | system design, research, UI and frontend, AI model and analysis, database, testing |
 
 ### Organisation diagram
 
 ```mermaid
 flowchart TD
-    Tutor[Module Tutor]
-    Team[DreamAI Team]
-    Z[Zayana - Design and Research]
-    N[Noor - Frontend]
-    M[Maram - AI and Analysis]
-    R[Reem - Database and Testing]
+    Author[Mohamed Mostafa Metawea]
+    Z[Design and Research]
+    N[Frontend]
+    M[AI and Analysis]
+    R[Database and Testing]
 
-    Tutor --> Team
-    Team --> Z
-    Team --> N
-    Team --> M
-    Team --> R
+    Author --> Z
+    Author --> N
+    Author --> M
+    Author --> R
 ```
 
 ### Software development diagram
