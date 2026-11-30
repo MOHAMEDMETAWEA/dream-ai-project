@@ -1,6 +1,6 @@
 # DreamAI Final Report Outline
 
-This outline follows the structure requested in the coursework PDF and adapts it to the DreamAI project.
+This outline follows the requested report structure and adapts it to the DreamAI project.
 
 ## Front matter
 
@@ -162,7 +162,7 @@ Possible content:
 
 ## 10. References
 
-Use Harvard referencing as required by the module.
+Use Harvard referencing.
 
 Likely references include:
 
