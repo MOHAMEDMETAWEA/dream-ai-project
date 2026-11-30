@@ -1,6 +1,6 @@
 """
 Unit Tests - Dream AI System
-Reem Khalfan Aljabri (230390) - Database & Testing
+Mohamed Mostafa Metawea
 
 Run with: python -m pytest tests/ -v
 Or just: python test_backend.py
